@@ -1,1 +1,10 @@
 Plantkriya adalah nama gabungan dua buah konsep.
+
+Dimana : 
+1. Plant(bahasa inggris), berkonsep sebagai tatacara menanam tanaman. Karena berlama-lama di depan handphone tidak baik untuk kesehatan mata, karena otot mata memerlukan penggerakan "dekat" dan "jauh" sedangkan layar hanya pandangan tetap. Di sini, bagian "plant" Pengguna diharuskan membaca tatacara yang ada, penyusunan pembacaan dibuat singkat agar tidak membosankan dan langsung mempraktikan. Ketika mulai kebingungan, mungkin Pengguna akan mencari bagaimana langkah selanjutnya, entah itu mencari di mesin pencari atau menanyakan orang tua.
+
+Meskipun singkat, tapi tatacara yang ditampilkan sudah jelas. Mungkin akan memerlukan proses berfikir. Di dalam bagian "plant" hanya memuat tatacara menanam saja. Tidak mengurus lebih lanjut (diusahakan memuat lanjutan mengurus tanaman), yang harus mengurus lebih lanjut adalah Pengguna. Mereka akan merasakan "itu punyaku" pada tanaman mereka yang di tanam. Sebab itu merupakan usaha mereka sendiri. Jadi, mereka akan mencari tatacara mengurus lebih lanjut tanaman yang ditanam, mungkin orangtua akan memperhatikan Pengguna. Dan ketika mereka salah, orangtua akan memberitahu kesalahan yg Pengguna buat.
+
+Lebih lanjut, pengguna akan merasakan adanya tanggung jawab dan keseruan saat menanam. Sebab tanaman juga merupakan makhluk hidup yang diciptakan Allah.
+
+2. Kriya, berkonsep seperti DIY(Do It Yourself), yang mana kriya == nama kerajinan. Dengan demikian pengguna juga akan langsung mempraktikan bagaimana membuat dengan barang yang ada(saat ini ada kertas, kardus dan botol), misal mereka mempunyai kertas warna "aha!, kita buat ini saja. Bagus sepertinya". Dengan membuat kerajinan kreatifitas Pengguna akan bertambah. Dan kreatifitas ini akan dibutuhkan pada saat kelak misal : dekorasi ulang tahun.
